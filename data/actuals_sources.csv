@@ -1,0 +1,15 @@
+metric,period,value,unit,scope,source,notes
+revenue,2026-9M,23526.91685234,억원,consolidated,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001208,actual
+operating_profit,2026-9M,2100.54675849,억원,consolidated,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001208,actual
+parent_net_income,2026-9M,1328.48516085,억원,parent attributable,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001208,actual
+operating_cash_flow,2026-9M,638.62450824,억원,consolidated,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001208,actual
+cash,2026-09-30,2160.06769929,억원,consolidated,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001208,actual
+trade_receivables,2026-09-30,5907.40344644,억원,consolidated,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001208,actual
+inventories,2026-09-30,4202.95562451,억원,consolidated,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001208,actual
+trade_payables,2026-09-30,4328.12202770,억원,consolidated,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001208,actual
+parent_book,2026-09-30,6385.22374108,억원,parent attributable,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001208,actual
+nci_book,2026-09-30,588.64881083,억원,noncontrolling,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001208,actual
+lease_liabilities,2026-09-30,728.31968181,억원,consolidated,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001208,actual
+cosmax_reference_price,2026-12-23,351500,원,KRX close,https://kr.investing.com/equities/cosmax-inc-historical-data,not current price
+kolmar_reference_price,2026-12-23,132900,원,KRX close,https://kkigit.com/stock/161890-한국콜마/history,not current price
+kolmar_eps_2027e,2026-11-30,9881,원,one analyst estimate,https://consensus.hankyung.com/analysis/downpdf?report_idx=654638,not market consensus

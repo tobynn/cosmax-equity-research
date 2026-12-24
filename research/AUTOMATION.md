@@ -16,3 +16,7 @@ GitHub 저장소 Settings → Secrets and variables → Actions에서 OpenDART �
 - 로컬 모의 테스트: `python3 -m unittest discover -s scripts -p 'test_*.py'`
 
 처음 실행 시 최근 21일에 접수된 해당 공시부터 검색한다. 종목코드를 통해 고유번호를 조회하며 유효한 고유번호는 상태 파일에 저장해 다음 실행에 재사용한다. 이 저장소에서 실환경 키를 이용한 전체 실행과 자동 커밋은 아직 확인되지 않았다.
+
+## 검증 기록
+
+2026년 12월 24일 [검증 실행 #1](https://github.com/tobynn/cosmax-equity-research/actions/runs/51609644910)은 작업을 시작했으나 `DART_API_KEY`가 없어 공시 조회·검증·커밋 단계가 건너뛰어졌다. 전체 작업의 성공 표시는 DART 조회 성공을 뜻하지 않는다. 키 등록 후 수동 실행해 조회 단계 결과를 다시 확인해야 한다.

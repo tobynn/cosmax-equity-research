@@ -20,3 +20,5 @@ GitHub 저장소 Settings → Secrets and variables → Actions에서 OpenDART �
 ## 검증 기록
 
 2026년 12월 24일 [검증 실행 #1](https://github.com/tobynn/cosmax-equity-research/actions/runs/51609644910)은 작업을 시작했으나 `DART_API_KEY`가 없어 공시 조회·검증·커밋 단계가 건너뛰어졌다. 전체 작업의 성공 표시는 DART 조회 성공을 뜻하지 않는다. 키 등록 후 수동 실행해 조회 단계 결과를 다시 확인해야 한다.
+
+2026년 12월 24일 같은 실행의 재시도에서는 DART 조회와 로그 검증이 모두 성공했다. 최근 21일 조회 범위에서 새 실적 관련 공시가 없어 새 기록은 추가되지 않았다. [실행 결과](https://github.com/tobynn/cosmax-equity-research/actions/runs/51609644910)
